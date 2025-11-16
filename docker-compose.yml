@@ -1,0 +1,13 @@
+services:
+  postgres:
+    container_name: bitkabir
+    image: postgres:15
+    ports:
+      - "5433:5432"
+    environment:
+      - POSTGRES_USER=bitkabir
+      - POSTGRES_PASSWORD=bitkabir
+      - POSTGRES_DB=nest_bitkabir
+      - PGDATA=/var/lib/postgresql/data
+    volumes:
+      - ./data/pg:/var/lib/postgresql/data
